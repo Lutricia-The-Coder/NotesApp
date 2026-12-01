@@ -71,6 +71,12 @@ Sorting is available on the Home, Work, Study and Personal notes screens.
 
 ![Add Screen](assets/addnotes.jpeg)
 
+
+## To download app 
+ ```
+ https://drive.google.com/drive/folders/1LTh7kdW1j-rukn8prqMsVfK1B94a3mL6?usp=sharing
+ 
+ ```
 ## 3. Technologies Used
 
 | Technology | Purpose |
